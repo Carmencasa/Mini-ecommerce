@@ -1,2 +1,2 @@
 # Mini-ecommerce
-Mini e-commerce realizzato con HTML, CSS e JavaScript
+E-commerce realizzato con HTML, CSS e JavaScript

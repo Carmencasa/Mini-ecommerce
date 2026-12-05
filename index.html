@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniShop - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h1>Mini<span>Shop.</span></h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#prodotti">Prodotti</a></li>
+                <li><a href="#footer">Contatti</a></li>
+            </ul>
+            <a href="#carrello" class="cart-link">
+                🛒 <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO MINISHOP</p>
+            <h2>Il tuo stile,<br>il tuo shopping.</h2>
+            <p>Scopri la nostra selezione di prodotti.</p>
+            <a href="#prodotti" class="hero-button">Scopri i prodotti →</a>
+        </div>
+    </section>
+
+    <!-- CATALOGO E CARRELLO -->
+    <main class="shop-layout">
+
+        <section class="products" id="prodotti">
+            <h2>I nostri prodotti</h2>
+
+            <div class="filters">
+                <input type="text" id="search"
+                    placeholder="🔍 Cerca un prodotto...">
+
+                <select id="category">
+                    <option value="all">Tutte le categorie</option>
+                    <option value="tech">Tecnologia</option>
+                    <option value="fashion">Abbigliamento</option>
+                    <option value="accessories">Accessori</option>
+                </select>
+            </div>
+
+            <div class="product-grid" id="product-grid"></div>
+        </section>
+
+        <aside class="cart" id="carrello">
+            <h2>🛒 Il tuo carrello</h2>
+
+            <div id="cart-items">
+                <p class="empty">Il carrello è vuoto.</p>
+            </div>
+
+            <div class="cart-total">
+                <strong>Totale:</strong>
+                <strong id="total">€0,00</strong>
+            </div>
+
+            <button id="checkout">Procedi all'acquisto</button>
+        </aside>
+
+    </main>
+
+    <!-- NOTIFICA -->
+    <div id="notification"></div>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <h2>Mini<span>Shop.</span></h2>
+        <p>Un progetto realizzato con HTML, CSS e JavaScript.</p>
+        <p>© 2026 MiniShop - Tutti i diritti riservati.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
